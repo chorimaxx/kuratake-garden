@@ -154,7 +154,7 @@ const gardenData = [
 ];
 
 const uiTexts = {
-  title: { en: "Leanne's Garden Diary", ja: "Leanne's Garden Diary" },
+  title: { en: "SunnySpot Sakaime Almanac", ja: "SunnySpot Sakaime Almanac" },
   subtitle: { en: "Interactive Seasonal Planner & Record", ja: "菜園・花暦インタラクティブカレンダー" },
   plant: { en: "PLANT", ja: "PLANT" },
   harvest: { en: "HARVEST", ja: "HARVEST" },
