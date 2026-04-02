@@ -103,7 +103,12 @@ const gardenData = [
       { name: { en: "Okra", ja: "オクラ (Okra)" }, type: "veg", action: "harvest", note: { en: "Mid-summer harvest.", ja: "真夏の収穫。" } },
       { name: { en: "Air Potato", ja: "エアーポテト" }, type: "veg", action: "harvest", note: { en: "Unique harvest.", ja: "空飛ぶジャガイモ。" } },
       { name: { en: "Zucchini", ja: "ズッキーニ (Zucchini)" }, type: "veg", action: "harvest", note: { en: "Prolific harvest.", ja: "多産な収穫。" } },
-      { name: { en: "Oranges", ja: "オレンジ (Oranges)" }, type: "veg", action: "general", note: { en: "Checking tree health.", ja: "木の状態をチェック。" } }
+      { name: { en: "Oranges", ja: "オレンジ (Oranges)" }, type: "veg", action: "general", note: { en: "Checking tree health.", ja: "木の状態をチェック。" } },
+      { name: { en: "Passion Fruit", ja: "パッションフルーツ" }, type: "veg", action: "harvest", date: { en: "Aug 7", ja: "8/7" }, note: { en: "Big passionfruit harvest.", ja: "大量の収穫。" } },
+      { name: { en: "Purple Corn & Watermelon", ja: "紫とうもろこしとスイカ" }, type: "veg", action: "harvest", date: { en: "Aug 9", ja: "8/9" }, note: { en: "Harvest along with passionfruit.", ja: "パッションフルーツと共に収穫。" } },
+      { name: { en: "Morning Glories", ja: "朝顔" }, type: "flower", action: "bloom", date: { en: "Aug 28", ja: "8/28" }, note: { en: "Morning glories are perfect.", ja: "完璧に咲き誇る。" } },
+      { name: { en: "Rainbow Corn", ja: "虹色とうもろこし" }, type: "veg", action: "harvest", date: { en: "Aug 30", ja: "8/30" }, note: { en: "Rainbow corn harvest.", ja: "収穫。" } },
+      { name: { en: "Hechima (Luffa)", ja: "へちま" }, type: "flower", action: "bloom", date: { en: "Aug 31", ja: "8/31" }, note: { en: "Hechima flowers bloom.", ja: "へちまの花が開花。" } }
     ]
   },
   {
@@ -113,7 +118,16 @@ const gardenData = [
       { name: { en: "Roselle", ja: "ローゼル (Roselle)" }, type: "veg", action: "harvest", note: { en: "Perfect for jam.", ja: "ジャム作りに最適。" } },
       { name: { en: "Moonflower", ja: "夕顔 (Moonflower)" }, type: "flower", action: "bloom", note: { en: "Night-blooming flower.", ja: "夜に咲く花。" } },
       { name: { en: "Morning Glory", ja: "朝顔 (Morning Glory)" }, type: "flower", action: "bloom", note: { en: "Late summer beauty.", ja: "夏の終わりを彩る。" } },
-      { name: { en: "Echinacea", ja: "エキナセア" }, type: "flower", action: "bloom", note: { en: "Herbal uses.", ja: "ハーブティーにも。" } }
+      { name: { en: "Echinacea", ja: "エキナセア" }, type: "flower", action: "bloom", note: { en: "Herbal uses.", ja: "ハーブティーにも。" } },
+      { name: { en: "Fig", ja: "イチジク" }, type: "veg", action: "harvest", date: { en: "Sep 4", ja: "9/4" }, note: { en: "Fig harvest.", ja: "イチジクの収穫。" } },
+      { name: { en: "Makuwauri (Oriental Melon)", ja: "まくわうり" }, type: "veg", action: "harvest", date: { en: "Sep 5", ja: "9/5" }, note: { en: "Harvest day.", ja: "収穫。" } },
+      { name: { en: "White Bulbs", ja: "白い球根植物" }, type: "flower", action: "bloom", date: { en: "Sep 16", ja: "9/16" }, note: { en: "White bulbs bloom.", ja: "開花。" } },
+      { name: { en: "Chestnuts", ja: "栗" }, type: "veg", action: "harvest", date: { en: "Sep 19-29", ja: "9/19-29" }, note: { en: "Continuous consecutive harvest.", ja: "連日のように栗の収穫を確認。" } },
+      { name: { en: "Spider Lily (Higanbana)", ja: "彼岸花 (ひがんばな)" }, type: "flower", action: "bloom", date: { en: "Sep 22, 28", ja: "9/22, 28" }, note: { en: "Full bloom recorded.", ja: "満開の記録。" } },
+      { name: { en: "Roselle", ja: "ローゼル" }, type: "veg", action: "harvest", date: { en: "Sep 22-24", ja: "9/22-24" }, note: { en: "Consecutive roselle harvest.", ja: "ローゼルの収穫が続く。" } },
+      { name: { en: "Shiso & Hechima", ja: "しそ、へちま" }, type: "veg", action: "general", date: { en: "Sep 24", ja: "9/24" }, note: { en: "Recorded in diary.", ja: "日記に記録。" } },
+      { name: { en: "Pumpkins & Gourds", ja: "かぼちゃ・ひょうたん" }, type: "veg", action: "harvest", date: { en: "Sep 25, 29", ja: "9/25, 29" }, note: { en: "Small green pumpkin, giant gourd.", ja: "小さな緑のかぼちゃ、巨大なひょうたん。" } },
+      { name: { en: "Purple Water Lilies", ja: "紫の睡蓮" }, type: "flower", action: "bloom", date: { en: "Sep 28", ja: "9/28" }, note: { en: "Bloom recorded.", ja: "開花を記録。" } }
     ]
   },
   {
@@ -125,7 +139,17 @@ const gardenData = [
       { name: { en: "Sesame", ja: "ごま (Sesame)" }, type: "veg", action: "harvest", note: { en: "Harvested on Oct 18th.", ja: "10/18 収穫。" } },
       { name: { en: "Snow Peas", ja: "スナップエンドウ" }, type: "veg", action: "plant", note: { en: "Planted on Oct 1st.", ja: "10/1 植え付け。" } },
       { name: { en: "Kinmokusei (Osmanthus)", ja: "金木犀" }, type: "flower", action: "bloom", note: { en: "Fragrant season (Oct 14th).", ja: "10/14 香りの季節。" } },
-      { name: { en: "Spider Lilies", ja: "彼岸花" }, type: "flower", action: "bloom", note: { en: "Autumn scenery.", ja: "秋の風景。" } }
+      { name: { en: "Spider Lilies", ja: "彼岸花" }, type: "flower", action: "bloom", note: { en: "Autumn scenery.", ja: "秋の風景。" } },
+      { name: { en: "Chestnuts", ja: "栗" }, type: "veg", action: "harvest", date: { en: "Oct 1-7", ja: "10/1-7" }, note: { en: "Chestnut harvest continues.", ja: "引き続き栗の収穫。" } },
+      { name: { en: "Jalapeno Pepper", ja: "ハラペーニョ" }, type: "veg", action: "harvest", date: { en: "Oct 5", ja: "10/5" }, note: { en: "Jalapeno pepper recorded along with roselle.", ja: "ローゼルと共に記録。" } },
+      { name: { en: "Purple Water Lily", ja: "紫の睡蓮" }, type: "flower", action: "bloom", date: { en: "Oct 6", ja: "10/6" }, note: { en: "Bloom recorded.", ja: "開花。" } },
+      { name: { en: "Pumpkin (Medium)", ja: "かぼちゃ (中)" }, type: "veg", action: "harvest", date: { en: "Oct 9-16", ja: "10/9-16" }, note: { en: "Medium sized pumpkin harvest.", ja: "中サイズのかぼちゃの収穫。" } },
+      { name: { en: "Amaryllis", ja: "アマリリス" }, type: "flower", action: "bloom", date: { en: "Oct 10", ja: "10/10" }, note: { en: "Amaryllis blooms.", ja: "開花の記録。" } },
+      { name: { en: "Myoga", ja: "みょうが" }, type: "veg", action: "harvest", date: { en: "Oct 13", ja: "10/13" }, note: { en: "Myoga harvest.", ja: "収穫。" } },
+      { name: { en: "Yellow Spider Lily", ja: "黄色の彼岸花" }, type: "flower", action: "bloom", date: { en: "Oct 14", ja: "10/14" }, note: { en: "Yellow spider lily blooms.", ja: "黄色い彼岸花が開花。" } },
+      { name: { en: "Orange Cosmos", ja: "オレンジのコスモス" }, type: "flower", action: "bloom", date: { en: "Oct 16", ja: "10/16" }, note: { en: "Orange cosmos.", ja: "開花の記録。" } },
+      { name: { en: "Red Rose & Hibiscus", ja: "赤いバラとハイビスカス" }, type: "flower", action: "bloom", date: { en: "Oct 18", ja: "10/18" }, note: { en: "Red rose and hibiscus bloom.", ja: "開花の記録。" } },
+      { name: { en: "Eggplant", ja: "なす" }, type: "veg", action: "harvest", date: { en: "Oct 20", ja: "10/20" }, note: { en: "Eggplant harvest.", ja: "なすの収穫。" } }
     ]
   },
   {
@@ -329,6 +353,11 @@ export default function App() {
                           <span className="text-sm font-bold text-stone-800 leading-tight">
                             {t(entry.name, lang)}
                           </span>
+                          {entry.date && (
+                            <span className="text-[11px] text-stone-500 font-medium font-mono">
+                              ({t(entry.date, lang)})
+                            </span>
+                          )}
                           <span className={`text-[9px] px-2 py-0.5 rounded-full uppercase font-black tracking-widest ${
                             entry.action === 'plant' ? 'bg-orange-100 text-orange-700' :
                             entry.action === 'harvest' ? 'bg-emerald-100 text-emerald-700' :
