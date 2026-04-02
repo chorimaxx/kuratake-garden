@@ -11,7 +11,17 @@ const gardenData = [
       { name: { en: "Spiral Broccoli", ja: "スパイラルブロッコリー" }, type: "veg", action: "harvest", note: { en: "Unique spiral shape.", ja: "Spiral Broccoli" } },
       { name: { en: "Shiitake Mushrooms", ja: "しいたけ (Shiitake)" }, type: "veg", action: "harvest", note: { en: "Drying (Dried) for preservation.", ja: "乾燥（Dried）保存。" } },
       { name: { en: "Green Onions (Negi)", ja: "ネギ (Green Onions)" }, type: "veg", action: "harvest", note: { en: "Harvesting for cooking.", ja: "収穫して料理に使用。" } },
-      { name: { en: "Kinkan (Kumquat)", ja: "金柑 (Kinkan)" }, type: "veg", action: "harvest", note: { en: "Winter citrus harvest.", ja: "冬の収穫。" } }
+      { name: { en: "Kinkan (Kumquat)", ja: "金柑 (Kinkan)" }, type: "veg", action: "harvest", note: { en: "Winter citrus harvest.", ja: "冬の収穫。" } },
+      { name: { en: "Broccoli", ja: "ブロッコリー" }, type: "veg", action: "harvest", date: { en: "Jan 2", ja: "1/2" }, note: { en: "Broccoli harvest.", ja: "収穫。" } },
+      { name: { en: "Yuzu", ja: "柚子" }, type: "veg", action: "harvest", date: { en: "Jan 5", ja: "1/5" }, note: { en: "Yuzu harvest.", ja: "柚子の収穫。" } },
+      { name: { en: "Pink Lilies", ja: "ピンクの百合" }, type: "flower", action: "bloom", date: { en: "Jan 7", ja: "1/7" }, note: { en: "Pink lilies bloom.", ja: "開花。" } },
+      { name: { en: "Purple Daikon", ja: "紫大根" }, type: "veg", action: "general", date: { en: "Jan 10", ja: "1/10" }, note: { en: "Purple daikon.", ja: "記録。" } },
+      { name: { en: "Citrus", ja: "柑橘類" }, type: "veg", action: "harvest", date: { en: "Jan 11", ja: "1/11" }, note: { en: "Citrus harvest.", ja: "収穫。" } },
+      { name: { en: "Purple Cabbage", ja: "紫キャベツ" }, type: "veg", action: "general", date: { en: "Jan 13", ja: "1/13" }, note: { en: "Medium size.", ja: "中くらいのサイズへ成長。" } },
+      { name: { en: "Plum & Red Camellia", ja: "梅と赤い椿" }, type: "flower", action: "bloom", date: { en: "Jan 16", ja: "1/16" }, note: { en: "Blossoms.", ja: "梅と赤い椿が開花。" } },
+      { name: { en: "Carrots", ja: "にんじん" }, type: "veg", action: "harvest", date: { en: "Jan 17", ja: "1/17" }, note: { en: "Carrot harvest.", ja: "収穫。" } },
+      { name: { en: "Amanatsu", ja: "甘夏" }, type: "veg", action: "harvest", date: { en: "Jan 23", ja: "1/23" }, note: { en: "Amanatsu harvest.", ja: "甘夏の収穫。" } },
+      { name: { en: "Kumquat", ja: "金柑" }, type: "veg", action: "harvest", date: { en: "Jan 27", ja: "1/27" }, note: { en: "Kumquat harvest.", ja: "金柑の収穫。" } }
     ]
   },
   {
@@ -26,7 +36,15 @@ const gardenData = [
       { name: { en: "Snow Drops", ja: "スノードロップ" }, type: "flower", action: "bloom", note: { en: "First signs of spring.", ja: "早春の開花。" } },
       { name: { en: "Daffodils", ja: "水仙 (Daffodils)" }, type: "flower", action: "bloom", note: { en: "Recorded on March 16th later.", ja: "3/16の記録あり。" } },
       { name: { en: "Magnolia", ja: "木蓮 (Magnolia)" }, type: "flower", action: "bloom", note: { en: "Around Feb 15th. Spring is coming.", ja: "2/15頃。春の訪れ。" } },
-      { name: { en: "Crocuses", ja: "クロッカス (Crocuses)" }, type: "flower", action: "bloom", note: { en: "Confirmed blooming on Feb 28th.", ja: "2/28に開花確認。" } }
+      { name: { en: "Crocuses", ja: "クロッカス (Crocuses)" }, type: "flower", action: "bloom", note: { en: "Confirmed blooming on Feb 28th.", ja: "2/28に開花確認。" } },
+      { name: { en: "Pansies", ja: "パンジー" }, type: "flower", action: "bloom", date: { en: "Feb 3", ja: "2/3" }, note: { en: "Pansies look nice.", ja: "花がきれいに咲いている。" } },
+      { name: { en: "Kumquat", ja: "金柑" }, type: "veg", action: "harvest", date: { en: "Feb 4, 22", ja: "2/4, 22" }, note: { en: "Kumquat harvest.", ja: "収穫の記録。" } },
+      { name: { en: "Red Cabbage", ja: "紫キャベツ" }, type: "veg", action: "general", date: { en: "Feb 5", ja: "2/5" }, note: { en: "Starting to form ball.", ja: "結球し始めた。" } },
+      { name: { en: "Ladybugs", ja: "てんとう虫" }, type: "veg", action: "general", date: { en: "Feb 7", ja: "2/7" }, note: { en: "Ladybugs observed.", ja: "てんとう虫を観察。" } },
+      { name: { en: "Oranges", ja: "オレンジ" }, type: "veg", action: "harvest", date: { en: "Feb 8", ja: "2/8" }, note: { en: "Harvest oranges.", ja: "収穫。" } },
+      { name: { en: "Rapeseed & Plum", ja: "菜の花と梅" }, type: "flower", action: "bloom", date: { en: "Feb 15, 17", ja: "2/15, 17" }, note: { en: "Full bloom recorded.", ja: "満開。" } },
+      { name: { en: "Magnolia", ja: "木蓮" }, type: "flower", action: "bloom", date: { en: "Feb 21-26", ja: "2/21-26" }, note: { en: "Starting to bloom to 80%.", ja: "開花が始まり、80%まで開花。" } },
+      { name: { en: "Radishes & Broccoli", ja: "大根とブロッコリー" }, type: "veg", action: "harvest", date: { en: "Feb 25", ja: "2/25" }, note: { en: "Harvest day.", ja: "記録。" } }
     ]
   },
   {
@@ -40,7 +58,18 @@ const gardenData = [
       { name: { en: "Sunflowers", ja: "ひまわり (Sunflowers)" }, type: "flower", action: "plant", note: { en: "Sowing seeds for summer.", ja: "夏に向けて種まき。" } },
       { name: { en: "Roses", ja: "バラ (Roses)" }, type: "flower", action: "general", note: { en: "Maintenance around March 17th.", ja: "3/17頃、手入れ。" } },
       { name: { en: "Peonies" }, type: "flower", action: "general", note: { en: "Growth progress record." } },
-      { name: { en: "Pansies", ja: "パンジー (Pansies)" }, type: "flower", action: "bloom", note: { en: "Edible pansies recorded.", ja: "食べられるパンジー。" } }
+      { name: { en: "Pansies", ja: "パンジー (Pansies)" }, type: "flower", action: "bloom", note: { en: "Edible pansies recorded.", ja: "食べられるパンジー。" } },
+      { name: { en: "Magnolia", ja: "木蓮" }, type: "flower", action: "bloom", date: { en: "Mar 1", ja: "3/1" }, note: { en: "Magnolia 100%.", ja: "100% 満開。" } },
+      { name: { en: "Daffodils", ja: "水仙" }, type: "flower", action: "bloom", date: { en: "Mar 2", ja: "3/2" }, note: { en: "Daffodils.", ja: "開花の記録。" } },
+      { name: { en: "Rapeseed", ja: "菜の花" }, type: "flower", action: "bloom", date: { en: "Mar 3-17", ja: "3/3-17" }, note: { en: "Rapeseed blossoms continuous record.", ja: "継続して開花の記録。" } },
+      { name: { en: "Carrots & Onions", ja: "にんじんと玉ねぎ" }, type: "veg", action: "general", date: { en: "Mar 6, 17", ja: "3/6, 17" }, note: { en: "Recorded.", ja: "記録。" } },
+      { name: { en: "Strawberry", ja: "いちご" }, type: "flower", action: "bloom", date: { en: "Mar 7", ja: "3/7" }, note: { en: "Strawberry flower.", ja: "いちごの花が開花。" } },
+      { name: { en: "Pansies", ja: "パンジー" }, type: "flower", action: "bloom", date: { en: "Mar 10, 19", ja: "3/10, 19" }, note: { en: "Pansies 100%.", ja: "100% 満開。" } },
+      { name: { en: "Cauliflower", ja: "カリフラワー" }, type: "veg", action: "general", date: { en: "Mar 13", ja: "3/13" }, note: { en: "Recorded.", ja: "記録。" } },
+      { name: { en: "Hyacinths & Daisies", ja: "ヒヤシンスとデージー" }, type: "flower", action: "bloom", date: { en: "Mar 21, 22", ja: "3/21-22" }, note: { en: "Spring bloom.", ja: "リビングストンデージーと共に開花。" } },
+      { name: { en: "Maple Leaves", ja: "もみじ" }, type: "flower", action: "general", date: { en: "Mar 23", ja: "3/23" }, note: { en: "New maple leaves.", ja: "新緑のもみじ。" } },
+      { name: { en: "Wild Cherry Trees", ja: "山桜" }, type: "flower", action: "bloom", date: { en: "Mar 24-27", ja: "3/24-27" }, note: { en: "80% to 100% bloom.", ja: "80%から100%の満開へ。" } },
+      { name: { en: "Freesia, Mitsubatsutsuji, Sweet Peas", ja: "フリージア、ミツバツツジ、スイートピー" }, type: "flower", action: "bloom", date: { en: "Mar 30", ja: "3/30" }, note: { en: "Multiple flowers bloom.", ja: "複数の花が開花。" } }
     ]
   },
   {
@@ -149,7 +178,11 @@ const gardenData = [
       { name: { en: "Yellow Spider Lily", ja: "黄色の彼岸花" }, type: "flower", action: "bloom", date: { en: "Oct 14", ja: "10/14" }, note: { en: "Yellow spider lily blooms.", ja: "黄色い彼岸花が開花。" } },
       { name: { en: "Orange Cosmos", ja: "オレンジのコスモス" }, type: "flower", action: "bloom", date: { en: "Oct 16", ja: "10/16" }, note: { en: "Orange cosmos.", ja: "開花の記録。" } },
       { name: { en: "Red Rose & Hibiscus", ja: "赤いバラとハイビスカス" }, type: "flower", action: "bloom", date: { en: "Oct 18", ja: "10/18" }, note: { en: "Red rose and hibiscus bloom.", ja: "開花の記録。" } },
-      { name: { en: "Eggplant", ja: "なす" }, type: "veg", action: "harvest", date: { en: "Oct 20", ja: "10/20" }, note: { en: "Eggplant harvest.", ja: "なすの収穫。" } }
+      { name: { en: "Eggplant", ja: "なす" }, type: "veg", action: "harvest", date: { en: "Oct 20", ja: "10/20" }, note: { en: "Eggplant harvest.", ja: "なすの収穫。" } },
+      { name: { en: "Passionfruit & Morning Glories", ja: "パッションフルーツと朝顔" }, type: "veg", action: "general", date: { en: "Oct 22", ja: "10/22" }, note: { en: "Passionfruit green.", ja: "パッションフルーツの実は緑。" } },
+      { name: { en: "Orange Cosmos", ja: "オレンジのコスモス" }, type: "flower", action: "bloom", date: { en: "Oct 25", ja: "10/25" }, note: { en: "Bloom.", ja: "開花。" } },
+      { name: { en: "Roselle, Pumpkin, Goya", ja: "ローゼル、かぼちゃ、ゴーヤ等" }, type: "veg", action: "harvest", date: { en: "Oct 26", ja: "10/26" }, note: { en: "Harvest day.", ja: "紫セージと共に複数収穫。" } },
+      { name: { en: "Purple Cabbage", ja: "紫キャベツ" }, type: "veg", action: "plant", date: { en: "Oct 31", ja: "10/31" }, note: { en: "Plant seedlings.", ja: "苗を植え付け。" } }
     ]
   },
   {
@@ -161,7 +194,21 @@ const gardenData = [
       { name: { en: "Wheat", ja: "小麦 (Wheat)" }, type: "veg", action: "plant", note: { en: "Planted on Nov 7th.", ja: "11/7 植え付け。" } },
       { name: { en: "Daikon Radish", ja: "大根 (Daikon)" }, type: "veg", action: "harvest", note: { en: "Winter harvest.", ja: "冬の収穫。" } },
       { name: { en: "Camellias", ja: "椿 (Camellias)" }, type: "flower", action: "bloom", note: { en: "Winter blossoms.", ja: "冬の花。" } },
-      { name: { en: "Fall Colors", ja: "紅葉 (Fall Colors)" }, type: "flower", action: "bloom", note: { en: "Peak on Nov 30th.", ja: "11/30 庭が鮮やかに。" } }
+      { name: { en: "Fall Colors", ja: "紅葉 (Fall Colors)" }, type: "flower", action: "bloom", note: { en: "Peak on Nov 30th.", ja: "11/30 庭が鮮やかに。" } },
+      { name: { en: "Blue/Pink Morning Glories", ja: "青・ピンクの朝顔" }, type: "flower", action: "bloom", date: { en: "Nov 1-27", ja: "11/1-27" }, note: { en: "Continuous bloom all month.", ja: "一ヶ月を通して繰り返し開花記録。" } },
+      { name: { en: "Gourds", ja: "ひょうたん" }, type: "veg", action: "general", date: { en: "Nov 2", ja: "11/2" }, note: { en: "Gourds recorded.", ja: "記録。" } },
+      { name: { en: "Banana Flowers", ja: "バナナの花" }, type: "flower", action: "bloom", date: { en: "Nov 3", ja: "11/3" }, note: { en: "Banana flowers.", ja: "開花の記録。" } },
+      { name: { en: "Kinmokusei (Osmanthus)", ja: "金木犀" }, type: "flower", action: "bloom", date: { en: "Nov 4", ja: "11/4" }, note: { en: "Full bloom.", ja: "満開。" } },
+      { name: { en: "Moon flower", ja: "夕顔" }, type: "flower", action: "bloom", date: { en: "Nov 5", ja: "11/5" }, note: { en: "Moon flower bloom.", ja: "夕顔の開花。" } },
+      { name: { en: "Eggplant, Peppers, Zucchini", ja: "なす・ピーマン等" }, type: "veg", action: "harvest", date: { en: "Nov 7", ja: "11/7" }, note: { en: "Harvest day.", ja: "記録。" } },
+      { name: { en: "Dry Persimon", ja: "干し柿" }, type: "veg", action: "general", date: { en: "Nov 10-14", ja: "11/10-14" }, note: { en: "Making dry persimons.", ja: "干し柿づくり。" } },
+      { name: { en: "Roselle Flowers", ja: "ローゼルの花" }, type: "flower", action: "bloom", date: { en: "Nov 12", ja: "11/12" }, note: { en: "Roselle flowers.", ja: "開花。" } },
+      { name: { en: "Dahlias", ja: "ダリア" }, type: "flower", action: "bloom", date: { en: "Nov 13", ja: "11/13" }, note: { en: "Blooming.", ja: "開花。" } },
+      { name: { en: "Peanuts", ja: "落花生" }, type: "veg", action: "general", date: { en: "Nov 15", ja: "11/15" }, note: { en: "Peanuts recorded.", ja: "記録。" } },
+      { name: { en: "Sweet Potatoes", ja: "さつまいも" }, type: "veg", action: "harvest", date: { en: "Nov 18, 24", ja: "11/18, 24" }, note: { en: "Harvest sweet potatoes.", ja: "さつまいもの収穫。" } },
+      { name: { en: "Radishes", ja: "ラディッシュ (二十日大根)" }, type: "veg", action: "harvest", date: { en: "Nov 21, 26, 30", ja: "11/21-30" }, note: { en: "Radish harvest.", ja: "大根と共に収穫。" } },
+      { name: { en: "Wheat & Rye", ja: "小麦とライ麦" }, type: "veg", action: "plant", date: { en: "Nov 25", ja: "11/25" }, note: { en: "Plant wheat and rye.", ja: "植え付け。" } },
+      { name: { en: "Small Orange Pumpkin", ja: "小さなオレンジかぼちゃ" }, type: "flower", action: "bloom", date: { en: "Nov 28", ja: "11/28" }, note: { en: "Moringa flowers also recorded.", ja: "モリンガの花と共に記録。" } }
     ]
   },
   {
@@ -172,7 +219,20 @@ const gardenData = [
       { name: { en: "Golden Peas", ja: "ゴールデンピース" }, type: "veg", action: "harvest", note: { en: "Winter peas.", ja: "Golden Peas" } },
       { name: { en: "Sweet Potato", ja: "さつまいも" }, type: "veg", action: "harvest", note: { en: "Stored for winter.", ja: "冬の保存食。" } },
       { name: { en: "Tsuwabuki", ja: "つわぶき (Tsuwa)" }, type: "flower", action: "bloom", note: { en: "Seasonal bloom on Dec 2nd.", ja: "12/2 季節の花。" } },
-      { name: { en: "Snow", ja: "雪 (Snow)" }, type: "flower", action: "general", note: { en: "Recorded snowfall on Dec 22nd.", ja: "12/22 降雪の記録。" } }
+      { name: { en: "Snow", ja: "雪 (Snow)" }, type: "flower", action: "general", note: { en: "Recorded snowfall on Dec 22nd.", ja: "12/22 降雪の記録。" } },
+      { name: { en: "Lemons, Banpeiyu", ja: "レモン、晩白柚、唐辛子" }, type: "veg", action: "harvest", date: { en: "Dec 2", ja: "12/2" }, note: { en: "Harvest day.", ja: "記録。" } },
+      { name: { en: "Akebi", ja: "あけび" }, type: "veg", action: "harvest", date: { en: "Dec 7", ja: "12/7" }, note: { en: "Akebi.", ja: "あけび。" } },
+      { name: { en: "Daikon", ja: "大根" }, type: "veg", action: "harvest", date: { en: "Dec 8, 18, 27", ja: "12/8, 18, 27" }, note: { en: "Harvest.", ja: "紫大根と共に収穫。" } },
+      { name: { en: "Unbe & Pink Camelias", ja: "うんべ（むべ）とピンクの椿" }, type: "flower", action: "bloom", date: { en: "Dec 9, 15", ja: "12/9, 15" }, note: { en: "Pink camelias bloom.", ja: "うんべ、ピンクの椿が開花。" } },
+      { name: { en: "Broccoli", ja: "ブロッコリー" }, type: "veg", action: "harvest", date: { en: "Dec 10", ja: "12/10" }, note: { en: "Harvest.", ja: "収穫。" } },
+      { name: { en: "Kumquats & Lettuce", ja: "金柑とレタス" }, type: "veg", action: "general", date: { en: "Dec 11", ja: "12/11" }, note: { en: "Maple tree fall colors.", ja: "もみじの紅葉。" } },
+      { name: { en: "Radishes", ja: "ラディッシュ" }, type: "veg", action: "harvest", date: { en: "Dec 13, 18", ja: "12/13, 18" }, note: { en: "Harvest.", ja: "収穫。" } },
+      { name: { en: "Small Pumpkin", ja: "小さなかぼちゃ" }, type: "flower", action: "bloom", date: { en: "Dec 15", ja: "12/15" }, note: { en: "Peak fall colors.", ja: "紅葉がピーク。" } },
+      { name: { en: "Quince", ja: "カリン (Quince)" }, type: "veg", action: "harvest", date: { en: "Dec 20", ja: "12/20" }, note: { en: "Quince harvest.", ja: "カリンの収穫。" } },
+      { name: { en: "Banpeiyu", ja: "晩白柚 (Banpeiyu)" }, type: "veg", action: "general", date: { en: "Dec 22", ja: "12/22" }, note: { en: "Banpeiyu recorded.", ja: "記録。" } },
+      { name: { en: "Dekopon", ja: "デコポン" }, type: "veg", action: "harvest", date: { en: "Dec 28", ja: "12/28" }, note: { en: "Dekopon harvest.", ja: "デコポンの収穫。" } },
+      { name: { en: "Kumquat & Rosehip", ja: "金柑とローズヒップ" }, type: "veg", action: "harvest", date: { en: "Dec 30", ja: "12/30" }, note: { en: "Harvest.", ja: "収穫。" } },
+      { name: { en: "Purple Kohlrabi", ja: "紫コールラビ" }, type: "veg", action: "harvest", date: { en: "Dec 31", ja: "12/31" }, note: { en: "Last day harvest.", ja: "年末の収穫。" } }
     ]
   }
 ];
